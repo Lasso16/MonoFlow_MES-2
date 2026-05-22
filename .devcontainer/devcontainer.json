@@ -1,0 +1,19 @@
+{
+  "name": "MonoFlow Dev",
+  "dockerComposeFile": ["docker-compose.yml"],
+  "service": "dev",
+  "workspaceFolder": "/workspaces/MonoFlow_MES",
+  "runServices": ["postgres"],
+  "shutdownAction": "stopCompose",
+  "forwardPorts": [5266, 5173, 5432],
+  "postCreateCommand": "dotnet restore backend/MonoFlow.slnx && cd frontend && npm ci",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-dotnettools.csharp",
+        "ms-dotnettools.csdevkit",
+        "dbaeumer.vscode-eslint"
+      ]
+    }
+  }
+}

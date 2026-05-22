@@ -11,6 +11,7 @@ export default defineConfig({
     css: false,
   },
   server: {
+    host: '0.0.0.0',
     proxy: {
       '/api': {
         target: 'http://localhost:5266',
