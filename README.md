@@ -27,11 +27,11 @@ No se requiere .NET ni Node instalados localmente para ejecutar la aplicacion.
 
 ```bash
 # Clonar el repositorio
-git clone <url-del-repo>
+git clone https://github.com/Lasso16/MonoFlow_MES
 cd MonoFlow_MES
 
 # Levantar todos los servicios
-docker-compose --env-file .env.docker up -d --build
+docker-compose up
 ```
 
 Primera ejecucion: 4-6 minutos (build de imagenes + migraciones + seeds).
